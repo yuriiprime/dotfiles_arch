@@ -1,0 +1,7 @@
+# Laptop-specific environment variables
+
+# Power management
+export LAPTOP_MODE=1
+
+# Display scaling
+export DISPLAY_SCALE=1.2

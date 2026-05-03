@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Steam (Wayland)
+Exec=/home/$USER/dotfiles/apps/steam/steam.sh
+Icon=steam
+Type=Application
+Categories=Game;

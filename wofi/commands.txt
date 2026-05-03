@@ -1,0 +1,18 @@
+🖥 Terminal
+🌐 Browser
+🎮 Steam
+📝 Obsidian
+💬 Discord
+🎵 Spotify
+
+⚙️ Restart Hyprland
+🔄 Reload config
+
+🔋 Profile: Mobile
+💻 Profile: Work
+🎮 Profile: Gaming
+
+🌐 Tailscale up
+📡 Tailscale status
+
+🧠 Ollama (desktop)

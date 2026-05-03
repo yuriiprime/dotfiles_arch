@@ -1,0 +1,8 @@
+# Desktop-specific environment variables
+
+# GPU and graphics
+export LIBVA_DRIVER_NAME=iHD
+export VDPAU_DRIVER=va_gl
+
+# Hardware-specific settings
+export DESKTOP_MACHINE=true

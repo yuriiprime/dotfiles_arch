@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Zen Browser (Wayland)
+Exec=/home/%u/dotfiles/apps/zen/zen.sh
+Icon=zen-browser
+Type=Application
+Categories=Network;

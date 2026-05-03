@@ -1,0 +1,7 @@
+width=600
+height=500
+location=center
+show=drun
+prompt=Keybinds
+allow_images=false
+insensitive=true

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Obsidian (Wayland)
+Exec=/home/%u/dotfiles/apps/obsidian/obsidian.sh
+Icon=obsidian
+Type=Application
+Categories=Office;

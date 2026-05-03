@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Discord (Wayland)
+Exec=/home/%u/dotfiles/apps/discord/discord.sh
+Icon=discord
+Type=Application
+Categories=Network;

@@ -1,0 +1,29 @@
+window {
+    margin: 0px;
+    border: 2px solid #a7c080;
+    background-color: #2b3339;
+    border-radius: 8px;
+    font-family: JetBrainsMono Nerd Font;
+}
+
+#input {
+    margin: 10px;
+    border: none;
+    color: #d3c6aa;
+    background-color: #323c41;
+    padding: 8px;
+}
+
+#entry {
+    padding: 6px;
+    color: #d3c6aa;
+}
+
+#entry:selected {
+    background-color: #a7c080;
+    color: #2b3339;
+}
+
+#text {
+    margin: 5px;
+}

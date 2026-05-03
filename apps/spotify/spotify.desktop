@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Spotify (Wayland)
+Exec=/home/%u/dotfiles/apps/spotify/spotify.sh
+Icon=spotify
+Type=Application
+Categories=Audio;

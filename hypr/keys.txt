@@ -1,0 +1,63 @@
+# Hyprland Keybindings Reference
+
+## Application Launcher
+SUPER + RETURN    - Open Terminal (Alacritty)
+SUPER + SPACE     - Open Application Launcher (Rofi)
+SUPER + E         - Open File Manager (Dolphin)
+SUPER + B         - Open Browser (Firefox)
+
+## Window Management
+SUPER + Q         - Kill active window
+SUPER + M         - Toggle fullscreen
+SUPER + F         - Toggle floating mode
+SUPER + P         - Pseudo-tile mode
+
+## Workspace Navigation
+SUPER + 1-9       - Switch to workspace 1-9
+SUPER + 0         - Switch to workspace 10
+SUPER + SHIFT + 1-9 - Move window to workspace 1-9
+SUPER + SHIFT + 0   - Move window to workspace 10
+
+## Window Focus
+SUPER + H         - Focus left window
+SUPER + J         - Focus down window
+SUPER + K         - Focus up window
+SUPER + L         - Focus right window
+
+## Window Resizing
+SUPER + ALT + H   - Resize left (-50px)
+SUPER + ALT + J   - Resize down (+50px)
+SUPER + ALT + K   - Resize up (-50px)
+SUPER + ALT + L   - Resize right (+50px)
+
+## Scratchpad
+SUPER + S         - Toggle scratchpad/magic workspace
+SUPER + SHIFT + S - Move window to scratchpad
+
+## Mouse Actions
+SUPER + MOUSE_L   - Move window
+SUPER + MOUSE_R   - Resize window
+SUPER + SCROLL    - Switch workspaces
+
+## Media Controls
+Play/Pause        - Toggle music playback
+Previous          - Previous track
+Next              - Next track
+
+## Volume
+Vol Up            - Increase volume +5%
+Vol Down          - Decrease volume -5%
+Mute              - Toggle mute
+
+## Brightness
+Brightness Up     - Increase brightness +5%
+Brightness Down   - Decrease brightness -5%
+
+## ⚙️ SYSTEM
+SUPER + SHIFT + R - Reload Hyprland config
+SUPER + G → gaming mode
+SUPER + W → work mode
+SUPER + M → mobile mode
+
+# ❓ POMOC
+SUPER + / → ten ekran

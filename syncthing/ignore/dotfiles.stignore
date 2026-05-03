@@ -1,0 +1,26 @@
+# Syncthing ignore patterns
+// Directories to ignore
+.git
+.vscode
+node_modules
+target
+dist
+build
+.env
+.env.local
+*.swp
+*.swo
+*~
+.DS_Store
+.cache
+.idea
+
+// Temporary files
+*.tmp
+*.log
+*.lock
+
+// System files
+*.bak
+*.old
+Thumbs.db
